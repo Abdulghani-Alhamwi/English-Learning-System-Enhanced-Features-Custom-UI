@@ -243,7 +243,7 @@ namespace Lib
             return -1;
         }
 
-        internal async static void DeleteWord(string SelectedWord, string EnglishFileName, string ArabicTranslationsFileName, string CheckedWordsFileName)
+        internal static void DeleteWord(string SelectedWord, string EnglishFileName, string ArabicTranslationsFileName, string CheckedWordsFileName)
         {
             if (SelectedWord != null)
             {

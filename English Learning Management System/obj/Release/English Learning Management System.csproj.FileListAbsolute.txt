@@ -27,6 +27,7 @@ D:\My Projects\English-Learning-System-Custom-UI-Enhanced-Features\English Learn
 D:\My Projects\English-Learning-System-Custom-UI-Enhanced-Features\English Learning Management System\obj\Release\English Learning Management System.pdb
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\bin\Release\Pre-Filled Files\ArabicTranslationWords.txt
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\bin\Release\Pre-Filled Files\EnglishWords.txt
+D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\bin\Release\ThirdPartyNotices\ThirdPartyNotices.txt
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\bin\Release\English Learning Management System.exe.config
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\bin\Release\English Learning Management System.exe.manifest
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\bin\Release\English Learning Management System.application
@@ -40,6 +41,7 @@ D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learn
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English Learning Management System.csproj.AssemblyReference.cache
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English_Learning_Management_System.Screens.frmEnglishWordsPresentaion.resources
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English_Learning_Management_System.Screens.frmAddMoreATransaltions.resources
+D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English_Learning_Management_System.Screens.frmAddUpdateEnglishWord.resources
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English_Learning_Management_System.Screens.frmExample.resources
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English_Learning_Management_System.Screens.frmLFFirstLoad.resources
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English_Learning_Management_System.Properties.Resources.resources
@@ -51,5 +53,3 @@ D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learn
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English .B1637C8A.Up2Date
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English Learning Management System.exe
 D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English Learning Management System.pdb
-D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\bin\Release\ThirdPartyNotices\ThirdPartyNotices.txt
-D:\My Projects\English-Learning-System-Enhanced-Features-Custom-UI\English Learning Management System\obj\Release\English_Learning_Management_System.Screens.frmAddUpdateEnglishWord.resources

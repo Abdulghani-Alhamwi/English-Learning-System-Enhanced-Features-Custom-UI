@@ -112,58 +112,39 @@ namespace English_Learning_Management_System
             }
             return 0;
         }
-        
 
-        void _CheckWords(bool UpdateMode=false,List<int>lWordsIds=null)
+        void _CheckWords()
         {
-            if (!UpdateMode)
+
+            if (lstvWords.SelectedItems.Count == 0)
             {
-                if (lstvWords.SelectedItems.Count == 0)
-                {
-                    MessageBox.Show("You must select word/s you want to Check first", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    return;
-                }
+                MessageBox.Show("You must select word/s you want to Check first", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
 
-                for (int i = 0; i < lstvWords.SelectedItems.Count; i++)
+            for (int i = 0; i < lstvWords.SelectedItems.Count; i++)
+            {
+                if (lstvWords.SelectedItems[i].BackColor != Color.Green)
                 {
-                    if (lstvWords.SelectedItems[i].BackColor != Color.Green)
+                    AddCheckedWordsToFile(clsWord.FixedCheckedWordsFileLocation, GetWordID(lstvWords.SelectedItems[i].Text));
+
+                    lstvWords.SelectedItems[i].BackColor = Color.Green;
+
+                    for (int j = 0; j < lstvWords.SelectedItems[i].SubItems.Count; j++)
                     {
-                        AddCheckedWordsToFile(clsWord.FixedCheckedWordsFileLocation, GetWordID(lstvWords.SelectedItems[i].Text));
-
-                        lstvWords.SelectedItems[i].BackColor = Color.Green;
-
-                        for (int j = 0; j < lstvWords.SelectedItems[i].SubItems.Count; j++)
-                        {
-                            lstvWords.SelectedItems[i].SubItems[j].BackColor = Color.Green;
-                        }
+                        lstvWords.SelectedItems[i].SubItems[j].BackColor = Color.Green;
                     }
-                }
-
-                for (int i = 0; i < lstvWords.SelectedItems.Count;)
-                {
-                    lstvWords.SelectedItems[i].Selected = false;
                 }
             }
 
-            else
+            for (int i = 0; i < lstvWords.SelectedItems.Count;)
             {
-                if (lWordsIds != null)
-                {
-                    for (int i = 0; i < lWordsIds.Count; i++)
-                    {
-                        AddCheckedWordsToFile(clsWord.FixedCheckedWordsFileLocation, lWordsIds[i]);
-                    }
-                }
+                lstvWords.SelectedItems[i].Selected = false;
             }
         }
 
-
-        private void AddWordsToListView(bool Refresh = false, bool UpdateMode = false,List<int>lWordsIds=null)
+        private void AddWordsToListView(bool Refresh = false)
         {
-            if(UpdateMode)
-            {
-                _CheckWords(UpdateMode,lWordsIds);
-            }
             ListViewItem Item;
 
             List<string> lWords = clsWord.LoadEnglishWordsFromFile(clsWord.FixedAppDataEnglishWordsLocation);
@@ -193,7 +174,6 @@ namespace English_Learning_Management_System
                         {
                             Item.SubItems.Add(lArabicTranslations[i]);
                             Item.SubItems[i].ForeColor = Color.FromArgb(255, 235, 235, 235);
-
                         }
 
                         for (int i = 0; i < CheckedWordsID.Count(); i++)
@@ -769,10 +749,9 @@ namespace English_Learning_Management_System
             else
                  frmAddWords = new frmAddUpdateEnglishWord(true, lstvWords.SelectedItems[0].Text, lstvWords.SelectedItems[0].SubItems[1].Text, lstvWords.SelectedItems[0].SubItems[2].Text, lstvWords.SelectedItems[0].SubItems[3].Text, lstvWords.SelectedItems[0].SubItems[4].Text);
 
-            List<int> lCheckedWordsIds = clsWord.LoadCheckedWordsIdFromFile(clsWord.FixedCheckedWordsFileLocation);
             frmAddWords.ShowDialog();
 
-            AddWordsToListView(true,true,lCheckedWordsIds);
+            AddWordsToListView(true);
         }
         bool IsScale100()
         {
